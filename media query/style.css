@@ -1,0 +1,23 @@
+.res{
+    background-color: aqua;
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+@media(max-width:480px){
+    .res{
+        background-color: red;
+        font-size: 14px;
+    }
+}
+@media(min-width:481px) and (max-width:768px){
+    .res{
+        background-color:green;
+        font-size: 18px;
+    }
+}
+meddia (min-width:769px){
+    .res{
+        
+    }
+}

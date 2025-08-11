@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[required]{
+            border: 2px solid red;
+        }
+        input[type="email"]{
+            background-color: aqua;
+        }
+        div[class~="highlite"]{
+            background-color: rgb(179, 111, 243);
+        }
+        p[lang|="en"]{
+            color: cornflowerblue;
+        }
+        a[href^="https"]{
+            
+            color: rgb(8, 159, 182);
+        }
+        img[src$=".jpeg"]{/*dollar-end with*/
+            border: 2px dashed rgb(227, 7, 132);
+            width: 120px;
+            
+        }
+        a[href*="about"]{/*asterisk*/
+            font-weight: bold;
+            text-decoration: underline;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+
+    <h2>Css attributes selector</h2>
+    <input type="text" placeholder="your name " required><br><br>
+    <input type="email" placeholder="your email"><br><br>
+    <div class="box highlite">highlited box</div>
+    <p lang="en">English paragraph</p>
+
+    <a href="https://example.com">login</a><br><br>
+
+    <img src="https://images.pexels.com/photos/5519470/pexels-photo-5519470.jpeg" alt=""><br><br>
+
+    <a href="https://example.com/about">About us</a>
+    
+      
+</body>
+</html>

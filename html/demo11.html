@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>This is a Game</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    body {
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #7703a9dd;
+      font-style: oblique;
+      color: rgb(11, 0, 0);
+      padding: 15px 10px;
+      display: flex;
+      align-items: center;
+      font-size: 20px;
+    }
+
+    header::before {
+      
+      margin-right: 10px;
+      font-size: 20px;
+    }
+
+    main {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      width: 150px;
+      background-color: #fff;
+      border-right: 1px solid #e0e0e0;
+    }
+
+    nav ul {
+      list-style: none;
+      
+    }
+
+    nav li {
+      padding: 12px 16px;
+      color: #171313ec;
+      border-left: 3px solid transparent;
+     
+    }
+
+    nav li:hover {
+      background-color: white;
+    }
+
+
+   
+    .Main {
+      flex: auto;
+      padding: 10px;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      gap: 25px;
+      background-color: #ffffff;
+    }
+
+    .box {
+       
+      background-color: #dc0bae;
+      width: 50%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>This is a Game</header>
+
+  <main>
+    <nav>
+      <ul>
+        <li class="active">LEVEL 1</li>
+        <li>LEVEL 2</li>
+        <li>LEVEL 3</li>
+        <li>LEVEL 4</li>++
+        <li>LEVEL 5</li>
+        <li>LEVEL 6</li>
+        
+      </ul>
+    </nav>
+
+    <div class="Main">
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+    </div>
+  </main>
+
+</body>
+</html>
