@@ -1,0 +1,16 @@
+nav {
+  background-color: blue;
+}
+nav ul {
+  list-style: none;
+}
+nav ul li {
+  display: inline-block;
+}
+nav ul a {
+  color: white;
+  text-decoration: none;
+}
+nav ul a:hover {
+  text-decoration: underline;
+}/*# sourceMappingURL=style.css.map */
